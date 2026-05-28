@@ -1,0 +1,121 @@
+restaurant_id,restaurant_name,cuisine_type,is_premium,avg_prep_time_min,location_id
+1,Restaurant_001,Biryani,0,15,8
+2,Restaurant_002,South Indian,0,16,15
+3,Restaurant_003,Fast Food,0,18,42
+4,Restaurant_004,Chinese,0,21,37
+5,Restaurant_005,Chinese,1,23,49
+6,Restaurant_006,Biryani,1,30,38
+7,Restaurant_007,South Indian,0,12,32
+8,Restaurant_008,Indian,0,18,18
+9,Restaurant_009,Indian,0,30,1
+10,Restaurant_010,Pizza,0,19,7
+11,Restaurant_011,Indian,0,25,15
+12,Restaurant_012,South Indian,0,18,3
+13,Restaurant_013,Chinese,0,20,26
+14,Restaurant_014,Indian,0,17,39
+15,Restaurant_015,Bakery,0,17,49
+16,Restaurant_016,Indian,0,14,25
+17,Restaurant_017,Chinese,0,20,44
+18,Restaurant_018,Indian,0,13,50
+19,Restaurant_019,Indian,1,28,43
+20,Restaurant_020,Indian,0,23,24
+21,Restaurant_021,Indian,0,19,17
+22,Restaurant_022,Indian,1,23,49
+23,Restaurant_023,Indian,0,20,13
+24,Restaurant_024,Pizza,0,16,21
+25,Restaurant_025,Biryani,1,29,4
+26,Restaurant_026,Fast Food,0,8,40
+27,Restaurant_027,Chinese,0,16,33
+28,Restaurant_028,Pizza,0,8,5
+29,Restaurant_029,Bakery,0,10,12
+30,Restaurant_030,South Indian,0,24,28
+31,Restaurant_031,Indian,0,22,28
+32,Restaurant_032,Indian,0,14,41
+33,Restaurant_033,Chinese,0,10,14
+34,Restaurant_034,Chinese,1,10,47
+35,Restaurant_035,Pizza,0,15,23
+36,Restaurant_036,Fast Food,0,30,42
+37,Restaurant_037,Indian,0,20,12
+38,Restaurant_038,Fast Food,0,15,2
+39,Restaurant_039,Pizza,1,27,3
+40,Restaurant_040,Indian,0,10,19
+41,Restaurant_041,South Indian,0,16,48
+42,Restaurant_042,Indian,0,18,3
+43,Restaurant_043,Bakery,1,24,19
+44,Restaurant_044,Indian,0,21,6
+45,Restaurant_045,South Indian,1,26,47
+46,Restaurant_046,Bakery,0,21,34
+47,Restaurant_047,Beverages,1,21,39
+48,Restaurant_048,South Indian,0,22,36
+49,Restaurant_049,South Indian,1,33,33
+50,Restaurant_050,Biryani,0,13,39
+51,Restaurant_051,South Indian,0,13,1
+52,Restaurant_052,Indian,1,31,44
+53,Restaurant_053,Pizza,1,24,37
+54,Restaurant_054,Pizza,1,32,37
+55,Restaurant_055,South Indian,0,15,20
+56,Restaurant_056,Fast Food,0,25,41
+57,Restaurant_057,Fast Food,0,18,20
+58,Restaurant_058,Biryani,0,19,3
+59,Restaurant_059,Chinese,1,32,46
+60,Restaurant_060,Indian,0,16,12
+61,Restaurant_061,Fast Food,0,13,6
+62,Restaurant_062,Fast Food,0,15,32
+63,Restaurant_063,Chinese,0,20,12
+64,Restaurant_064,Fast Food,0,10,43
+65,Restaurant_065,Fast Food,1,28,23
+66,Restaurant_066,Fast Food,0,15,1
+67,Restaurant_067,Fast Food,1,30,48
+68,Restaurant_068,Biryani,0,8,26
+69,Restaurant_069,Chinese,0,14,14
+70,Restaurant_070,Bakery,0,9,34
+71,Restaurant_071,Bakery,0,13,27
+72,Restaurant_072,Fast Food,1,26,2
+73,Restaurant_073,Fast Food,0,17,38
+74,Restaurant_074,Pizza,1,23,21
+75,Restaurant_075,South Indian,0,17,35
+76,Restaurant_076,Biryani,0,19,45
+77,Restaurant_077,South Indian,0,12,31
+78,Restaurant_078,Pizza,0,21,34
+79,Restaurant_079,Biryani,1,28,13
+80,Restaurant_080,Chinese,0,19,12
+81,Restaurant_081,Biryani,1,27,21
+82,Restaurant_082,Chinese,0,19,43
+83,Restaurant_083,Biryani,0,28,27
+84,Restaurant_084,South Indian,1,24,18
+85,Restaurant_085,Indian,1,23,39
+86,Restaurant_086,Biryani,1,21,43
+87,Restaurant_087,Indian,0,12,46
+88,Restaurant_088,Biryani,0,11,15
+89,Restaurant_089,Indian,0,13,36
+90,Restaurant_090,Bakery,0,17,30
+91,Restaurant_091,Indian,0,19,23
+92,Restaurant_092,Beverages,1,25,20
+93,Restaurant_093,South Indian,0,14,6
+94,Restaurant_094,Pizza,0,22,14
+95,Restaurant_095,South Indian,0,21,28
+96,Restaurant_096,South Indian,0,17,45
+97,Restaurant_097,Bakery,0,14,44
+98,Restaurant_098,Chinese,0,20,10
+99,Restaurant_099,Pizza,1,25,34
+100,Restaurant_100,Indian,0,10,5
+101,Restaurant_101,Biryani,0,17,34
+102,Restaurant_102,Indian,0,19,18
+103,Restaurant_103,Pizza,1,20,23
+104,Restaurant_104,Pizza,1,25,36
+105,Restaurant_105,Fast Food,0,10,22
+106,Restaurant_106,Pizza,0,24,41
+107,Restaurant_107,South Indian,0,24,27
+108,Restaurant_108,South Indian,0,16,50
+109,Restaurant_109,Fast Food,0,19,32
+110,Restaurant_110,Pizza,0,8,15
+111,Restaurant_111,Bakery,0,12,39
+112,Restaurant_112,Indian,0,16,21
+113,Restaurant_113,Indian,0,12,27
+114,Restaurant_114,Indian,0,21,7
+115,Restaurant_115,Biryani,1,34,6
+116,Restaurant_116,Fast Food,0,12,29
+117,Restaurant_117,South Indian,0,13,10
+118,Restaurant_118,Biryani,0,19,50
+119,Restaurant_119,Fast Food,0,26,43
+120,Restaurant_120,Bakery,0,11,36

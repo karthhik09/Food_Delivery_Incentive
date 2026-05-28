@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+.venv/
+
+.DS_Store
+.vscode/
+
+.ipynb_checkpoints/
+*.pkl
+data/processed/winsorize_log.json
